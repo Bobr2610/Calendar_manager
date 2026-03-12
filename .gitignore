@@ -1,0 +1,7 @@
+.env
+.env.local
+output/
+token.pickle
+credentials.json
+*.pyc
+__pycache__/
